@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feedback</title>
+  <link rel="stylesheet" href="feedback.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-logo">Forms</div>
+    <ul class="nav-links">
+      <li><a href="../Registration/index.html">Registration</a></li>
+      <li><a href="../Order/order.html">Order</a></li>
+      <li><a href="../OTP-LOGIN/OTP-login.html">OTP login</a></li>
+      <li><a href="../Upload/upload.html">Upload</a></li>
+      <li><a href="feedback.html">Feedback</a></li>
+    </ul>
+  </nav>
+
+  <form id="feedbackForm" class="main-form">
+    <p>Name:</p>
+    <input type="text" id="name" placeholder="Name">
+    <div id="nameMessage"></div>
+
+    <p>Email:</p>
+    <input type="email" id="email" placeholder="Email">
+    <div id="emailMessage"></div>
+
+    <p>Topic:</p>
+    <select id="topic">
+      <option value="">Select topic</option>
+      <option value="question">Question</option>
+      <option value="complaint">Complaint</option>
+      <option value="suggestion">Suggestion</option>
+      <option value="other">Other</option>
+    </select>
+    <div id="topicMessage"></div>
+
+    <div id="otherField" style="display: none;">
+      <p>Please specify:</p>
+      <textarea id="otherText" placeholder="Describe your topic"></textarea>
+      <div id="otherMessage"></div>
+    </div>
+
+    <p>Message:</p>
+    <textarea id="message" placeholder="Your message"></textarea>
+    <div id="messageBox"></div>
+
+    <button type="submit">Send</button>
+  </form>
+
+  <script src="feedback.js"></script>
+</body>
+</html>

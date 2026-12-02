@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload</title>
+    <link rel="stylesheet" href="upload.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-logo">Forms</div>
+        <ul class="nav-links">
+            <li><a href="../Registration/index.html">Registration</a></li>
+            <li><a href="../Order/order.html">Order</a></li>
+            <li><a href="../OTP-LOGIN/OTP-login.html">OTP login</a></li>
+            <li><a href="upload.html">Upload</a></li>
+            <li><a href="../Feedback/feedback.html">Feedback</a></li>
+        </ul>
+    </nav>
+
+    <form id="uploadForm" class="main-form">
+        <p>Name:</p>
+        <input type="text" id="name" placeholder="Name">
+        <div id="nameMessage"></div>
+
+        <p>Email:</p>
+        <input type="email" id="email" placeholder="Email">
+        <div id="emailMessage"></div>
+
+        <p>Upload photo:</p>
+        <input type="file" id="file" accept="image/*">
+        <div id="fileMessage"></div>
+
+        <p>Comment:</p>
+        <textarea id="comment" placeholder="Comment (optional)"></textarea>
+
+        <button type="submit">Upload</button>
+    </form>
+
+    <script src="upload.js"></script>
+</body>
+
+</html>
