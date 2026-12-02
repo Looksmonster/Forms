@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="order.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-logo">Forms</div>
+        <ul class="nav-links">
+            <li><a href="../index.html">Registration</a></li>
+            <li><a href="order.html">Order</a></li>
+            <li><a href="../feedback.html">Обратная связь</a></li>
+            <li><a href="../profile.html">Профиль</a></li>
+            <li><a href="../contacts.html">Контакты</a></li>
+        </ul>
+    </nav>
+
+    <form class="main-form">
+        <p>Enter your name:</p>
+        <input type="text" id="name" placeholder="Name">
+        <div id="nameMessage"></div>
+
+        <p>Enter your surname:</p>
+        <input type="text" id="surname" placeholder="Surname">
+        <div id="surnameMessage"></div>
+
+        <p>Enter your email:</p>
+        <input type="email" id="email" placeholder="Email">
+        <div id="emailMessage"></div>
+
+        <p>Enter your phone number:</p>
+        <input type="tel" id="phone" placeholder="Phone Number">
+        <div id="phoneMessage"></div>
+
+        <p>Order type:</p>
+        <div class="radio-group">
+            <label><input type="radio" name="orderType" value="delivery"> Delivery</label>
+            <label><input type="radio" name="orderType" value="pickup"> Pickup</label>
+        </div>
+
+        <div id="deliveryFields" style="display: none;">
+            <p>Street:</p>
+            <input type="text" id="street" placeholder="Street">
+            <div id="streetMessage"></div>
+
+            <p>House number:</p>
+            <input type="text" id="houseNumber" placeholder="Apartment/House Number">
+            <div id="houseMessage"></div>
+        </div>
+        <div id="pickupFields"></div>
+
+        <p>Enter your order details:</p>
+        <textarea id="orderDetails" placeholder="Order Details"></textarea>
+        <div id="orderMessage"></div>
+
+        <button type="submit">Place Order</button>
+    </form>
+
+    <script src="order.js"></script>
+</body>
+
+</html>
